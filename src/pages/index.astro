@@ -23,21 +23,18 @@ const projects = isFeatureEnabled("projects")
 ---
 
 <PageLayout title="Home" description={SITE.DESCRIPTION}>
-  <!-- Light Mode: Particles -->
   <div class="absolute inset-0 block dark:hidden">
     <div id="particles1" class="fixed inset-0"></div>
     <div id="particles2" class="fixed inset-0"></div>
     <div id="particles3" class="fixed inset-0"></div>
   </div>
 
-  <!-- Dark Theme: Stars -->
   <div class="absolute inset-0 bg-main hidden dark:block">
     <div id="stars1" class="fixed inset-0"></div>
     <div id="stars2" class="fixed inset-0"></div>
     <div id="stars3" class="fixed inset-0"></div>
   </div>
 
-  <!-- Dark Theme: Twinkling Stars / Metors -->
   <div id="galaxy" class="fixed inset-0">
     <div class="hidden dark:block">
       <TwinklingStars />
@@ -47,7 +44,6 @@ const projects = isFeatureEnabled("projects")
 
   <script is:inline src="/js/bg.js"></script>
 
-  <!-- HERO -->
   <section class="relative h-screen w-full">
     <Crescent />
 
@@ -101,7 +97,6 @@ const projects = isFeatureEnabled("projects")
         </article>
       </section>
 
-      <!-- Blog Preview Section -->
       <section class="animate">
         <div class="space-y-4">
           <div class="flex justify-between">
@@ -132,7 +127,6 @@ const projects = isFeatureEnabled("projects")
         </div>
       </section>
 
-      <!-- Project Preview Section -->
       {
         isFeatureEnabled("projects") && (
           <section class="animate">

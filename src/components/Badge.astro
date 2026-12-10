@@ -21,26 +21,11 @@ export interface Props {
   emoji?: string;
 }
 
+// Tailwind can't infer dynamic classes; list them so they're generated:
+// bg-green-500 bg-amber-500 bg-red-500 bg-blue-500 bg-pink-500
+// bg-purple-500 bg-teal-500 bg-indigo-500 bg-cyan-500
 const { variant, text, emoji } = Astro.props;
 ---
-
-<!-- I use this for loading color, I think tailwind
-is too stupid to dynamically infer colors. -->
-<!-- <div
-  class={cn(
-    "bg-green-500",
-    "bg-amber-500",
-    "bg-red-500",
-    "bg-blue-500",
-    "bg-pink-500",
-    "bg-purple-500",
-    "bg-teal-500",
-    "bg-indigo-500",
-    "bg-cyan-500",
-    "hidden"
-  )}
->
-</div> -->
 
 <div
   class={cn(
